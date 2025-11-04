@@ -1,0 +1,17 @@
+train: train/images
+val: val/images
+
+nc: 12
+names:
+  0: 1 dinar
+  1: 10 dinars
+  2: 10 millimes
+  3: 100 millimes
+  4: 2 dinars
+  5: 20 dinars
+  6: 20 millimes
+  7: 200 millimes
+  8: 5 dinars
+  9: 50 dinars
+  10: 50 millimes
+  11: 500 millimes

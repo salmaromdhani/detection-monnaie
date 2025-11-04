@@ -1,0 +1,57 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "1 dinar"
+    },
+    {
+      "id": 1,
+      "name": "10 dinars"
+    },
+    {
+      "id": 2,
+      "name": "10 millimes"
+    },
+    {
+      "id": 3,
+      "name": "100 millimes"
+    },
+    {
+      "id": 4,
+      "name": "2 dinars"
+    },
+    {
+      "id": 5,
+      "name": "20 dinars"
+    },
+    {
+      "id": 6,
+      "name": "20 millimes"
+    },
+    {
+      "id": 7,
+      "name": "200 millimes"
+    },
+    {
+      "id": 8,
+      "name": "5 dinars"
+    },
+    {
+      "id": 9,
+      "name": "50 dinars"
+    },
+    {
+      "id": 10,
+      "name": "50 millimes"
+    },
+    {
+      "id": 11,
+      "name": "500 millimes"
+    }
+  ],
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}
